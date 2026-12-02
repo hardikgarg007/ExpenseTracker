@@ -1,0 +1,10 @@
+date,category,amount,payment_method,description,recurring
+2026-12-01,FOOD,180.00,UPI,Canteen lunch with friends,false
+2026-12-01,TRAVEL,95.00,Cash,Auto to market,false
+2026-12-01,Shopping,1299,UPI,"Hoodie, size M",false
+2026-12-01,BILLS,299.00,UPI,Mobile recharge (Jio),true
+2026-13-45,FOOD,120.00,UPI,This row has an invalid date,false
+2026-12-01,PETS,300.00,UPI,This row has an unknown category,false
+2026-12-01,FOOD,-50.00,Cash,This row has a negative amount,false
+2026-12-01,EDUCATION,abc,UPI,This row has a non-numeric amount,false
+2035-01-01,OTHER,500.00,UPI,This row has a future date,false

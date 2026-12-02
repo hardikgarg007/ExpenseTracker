@@ -1,0 +1,140 @@
+date,category,amount,payment_method,description,recurring
+2026-08-01,BILLS,299.00,UPI,Mobile recharge (Jio),true
+2026-08-01,TRAVEL,242.00,UPI,Uber ride,false
+2026-08-02,RENT,6500.00,Net Banking,PG room rent,true
+2026-08-02,FOOD,53.00,UPI,Night canteen maggi and chai,false
+2026-08-02,SHOPPING,1333.00,Debit Card,T-shirts,false
+2026-08-03,ENTERTAINMENT,149.00,Credit Card,Netflix subscription,true
+2026-08-03,TRAVEL,798.00,UPI,Train ticket home,false
+2026-08-05,HEALTH,1200.00,UPI,Gym membership,true
+2026-08-05,OTHER,1291.00,UPI,Birthday gift for friend,false
+2026-08-07,BILLS,350.00,UPI,Wi-Fi bill share,true
+2026-08-07,FOOD,138.00,Net Banking,Cafe coffee,false
+2026-08-08,ENTERTAINMENT,300.00,Cash,Movie ticket,false
+2026-08-10,ENTERTAINMENT,119.00,Debit Card,Spotify premium,true
+2026-08-10,FOOD,537.00,Debit Card,Swiggy order with friends,false
+2026-08-11,FOOD,88.00,UPI,Night canteen maggi and chai,false
+2026-08-13,OTHER,278.00,UPI,Laundry,false
+2026-08-14,FOOD,80.00,UPI,Night canteen maggi and chai,false
+2026-08-19,OTHER,1102.00,UPI,Birthday gift for friend,false
+2026-08-20,FOOD,89.00,UPI,Canteen lunch,false
+2026-08-20,EDUCATION,592.00,Cash,Reference book - Java,false
+2026-08-22,FOOD,892.00,UPI,Weekend dinner outing,false
+2026-08-23,FOOD,524.00,Cash,Swiggy order with friends,false
+2026-08-23,TRAVEL,185.00,Cash,Bus ticket to Chandigarh,false
+2026-08-24,FOOD,83.00,UPI,Bakery items,false
+2026-08-25,FOOD,60.00,Cash,Fruit and juice,false
+2026-08-27,TRAVEL,261.00,Debit Card,Metro card recharge,false
+2026-08-27,ENTERTAINMENT,267.00,UPI,Movie ticket,false
+2026-08-28,FOOD,76.00,UPI,Night canteen maggi and chai,false
+2026-08-28,SHOPPING,1328.00,Credit Card,Amazon order - earphones,false
+2026-08-29,FOOD,221.00,UPI,Cafe coffee,false
+2026-09-01,BILLS,299.00,UPI,Mobile recharge (Jio),true
+2026-09-01,TRAVEL,238.00,UPI,Metro card recharge,false
+2026-09-02,RENT,6500.00,Net Banking,PG room rent,true
+2026-09-02,FOOD,425.00,UPI,Swiggy order with friends,false
+2026-09-03,ENTERTAINMENT,149.00,Credit Card,Netflix subscription,true
+2026-09-03,SHOPPING,2266.00,UPI,Running shoes,false
+2026-09-04,FOOD,238.00,UPI,Zomato dinner order,false
+2026-09-05,HEALTH,1200.00,UPI,Gym membership,true
+2026-09-06,FOOD,341.00,UPI,Zomato dinner order,false
+2026-09-06,ENTERTAINMENT,1220.00,UPI,Concert pass,false
+2026-09-07,BILLS,350.00,UPI,Wi-Fi bill share,true
+2026-09-07,FOOD,120.00,UPI,Canteen lunch,false
+2026-09-08,EDUCATION,169.00,Debit Card,Stationery,false
+2026-09-09,TRAVEL,225.00,Credit Card,Uber ride,false
+2026-09-10,ENTERTAINMENT,119.00,Debit Card,Spotify premium,true
+2026-09-10,FOOD,109.00,Cash,Bakery items,false
+2026-09-10,EDUCATION,449.00,Debit Card,Online course (Udemy),false
+2026-09-11,EDUCATION,239.00,UPI,Stationery,false
+2026-09-12,FOOD,101.00,Cash,Fruit and juice,false
+2026-09-13,FOOD,223.00,Debit Card,Cafe coffee,false
+2026-09-14,FOOD,511.00,Cash,Swiggy order with friends,false
+2026-09-15,TRAVEL,236.00,UPI,Bus ticket to Chandigarh,false
+2026-09-15,ENTERTAINMENT,643.00,Net Banking,Bowling with friends,false
+2026-09-16,FOOD,446.00,Cash,Swiggy order with friends,false
+2026-09-18,FOOD,457.00,Debit Card,Zomato dinner order,false
+2026-09-19,FOOD,194.00,UPI,Bakery items,false
+2026-09-20,FOOD,390.00,Cash,Swiggy order with friends,false
+2026-09-20,TRAVEL,240.00,UPI,Uber ride,false
+2026-09-21,FOOD,282.00,Cash,Swiggy order with friends,false
+2026-09-22,HEALTH,452.00,Cash,Doctor consultation,false
+2026-09-24,FOOD,109.00,UPI,Canteen lunch,false
+2026-09-25,FOOD,135.00,Credit Card,Fruit and juice,false
+2026-09-26,FOOD,617.00,UPI,Weekend dinner outing,false
+2026-09-27,FOOD,93.00,UPI,Bakery items,false
+2026-09-27,SHOPPING,940.00,UPI,Backpack,false
+2026-09-27,HEALTH,202.00,UPI,Medicines,false
+2026-09-28,FOOD,488.00,UPI,Swiggy order with friends,false
+2026-09-29,TRAVEL,119.00,UPI,Auto to bus stand,false
+2026-10-01,BILLS,299.00,UPI,Mobile recharge (Jio),true
+2026-10-01,SHOPPING,469.00,UPI,Toiletries,false
+2026-10-01,EDUCATION,83.00,Cash,Stationery,false
+2026-10-02,RENT,6500.00,Net Banking,PG room rent,true
+2026-10-03,ENTERTAINMENT,149.00,Credit Card,Netflix subscription,true
+2026-10-04,TRAVEL,699.00,Cash,Train ticket home,false
+2026-10-05,HEALTH,1200.00,UPI,Gym membership,true
+2026-10-05,FOOD,608.00,UPI,Groceries and snacks,false
+2026-10-05,HEALTH,123.00,UPI,Medicines,false
+2026-10-06,FOOD,493.00,Cash,Swiggy order with friends,false
+2026-10-06,SHOPPING,2452.00,Cash,Running shoes,false
+2026-10-07,BILLS,350.00,UPI,Wi-Fi bill share,true
+2026-10-07,FOOD,130.00,UPI,Fruit and juice,false
+2026-10-10,ENTERTAINMENT,119.00,Debit Card,Spotify premium,true
+2026-10-10,TRAVEL,63.00,Debit Card,Auto to bus stand,false
+2026-10-11,FOOD,240.00,Cash,Cafe coffee,false
+2026-10-11,EDUCATION,478.00,UPI,Online course (Udemy),false
+2026-10-12,FOOD,375.00,UPI,Zomato dinner order,false
+2026-10-13,FOOD,676.00,UPI,Weekend dinner outing,false
+2026-10-15,FOOD,802.00,Net Banking,Weekend dinner outing,false
+2026-10-15,SHOPPING,3446.00,UPI,Running shoes,false
+2026-10-18,FOOD,69.00,UPI,Night canteen maggi and chai,false
+2026-10-18,OTHER,476.00,UPI,Donation,false
+2026-10-19,TRAVEL,236.00,Credit Card,Bus ticket to Chandigarh,false
+2026-10-19,EDUCATION,227.00,UPI,Stationery,false
+2026-10-20,FOOD,166.00,Credit Card,Cafe coffee,false
+2026-10-21,FOOD,388.00,Cash,Zomato dinner order,false
+2026-10-22,FOOD,259.00,Cash,Groceries and snacks,false
+2026-10-22,EDUCATION,179.00,Cash,Lab manual,false
+2026-10-22,ENTERTAINMENT,1436.00,Cash,Concert pass,false
+2026-10-23,FOOD,113.00,UPI,Bakery items,false
+2026-10-24,FOOD,83.00,Debit Card,Bakery items,false
+2026-10-25,FOOD,250.00,UPI,Cafe coffee,false
+2026-10-26,EDUCATION,536.00,Debit Card,Online course (Udemy),false
+2026-10-26,HEALTH,1705.00,Credit Card,Protein supplement,false
+2026-10-29,FOOD,811.00,Cash,Weekend dinner outing,false
+2026-10-29,OTHER,175.00,Cash,Laundry,false
+2026-10-30,FOOD,457.00,UPI,Weekend dinner outing,false
+2026-11-01,BILLS,299.00,UPI,Mobile recharge (Jio),true
+2026-11-01,EDUCATION,70.00,UPI,Printouts and spiral binding,false
+2026-11-02,RENT,6500.00,Net Banking,PG room rent,true
+2026-11-02,FOOD,68.00,UPI,Night canteen maggi and chai,false
+2026-11-02,EDUCATION,77.00,UPI,Printouts and spiral binding,false
+2026-11-03,ENTERTAINMENT,149.00,Credit Card,Netflix subscription,true
+2026-11-03,EDUCATION,510.00,Cash,Online course (Udemy),false
+2026-11-04,FOOD,122.00,Cash,Cafe coffee,false
+2026-11-05,HEALTH,1200.00,UPI,Gym membership,true
+2026-11-06,FOOD,494.00,UPI,Groceries and snacks,false
+2026-11-07,BILLS,350.00,UPI,Wi-Fi bill share,true
+2026-11-07,SHOPPING,504.00,UPI,Toiletries,false
+2026-11-08,FOOD,155.00,UPI,Cafe coffee,false
+2026-11-09,FOOD,203.00,Cash,Cafe coffee,false
+2026-11-09,TRAVEL,250.00,Debit Card,Bus ticket to Chandigarh,false
+2026-11-10,ENTERTAINMENT,119.00,Debit Card,Spotify premium,true
+2026-11-11,FOOD,596.00,Cash,Swiggy order with friends,false
+2026-11-11,HEALTH,1526.00,Cash,Protein supplement,false
+2026-11-14,EDUCATION,78.00,Cash,Printouts and spiral binding,false
+2026-11-15,FOOD,543.00,Debit Card,Groceries and snacks,false
+2026-11-16,FOOD,128.00,UPI,Cafe coffee,false
+2026-11-17,SHOPPING,2387.00,UPI,Running shoes,false
+2026-11-18,SHOPPING,2497.00,UPI,Running shoes,false
+2026-11-21,FOOD,551.00,UPI,Swiggy order with friends,false
+2026-11-21,TRAVEL,193.00,UPI,Uber ride,false
+2026-11-22,FOOD,68.00,Debit Card,Night canteen maggi and chai,false
+2026-11-23,TRAVEL,1317.00,Cash,Train ticket home,false
+2026-11-24,FOOD,253.00,UPI,Zomato dinner order,false
+2026-11-25,FOOD,72.00,UPI,Fruit and juice,false
+2026-11-26,FOOD,623.00,Cash,Groceries and snacks,false
+2026-11-28,FOOD,135.00,Debit Card,Canteen lunch,false
+2026-11-29,TRAVEL,333.00,UPI,Uber ride,false
+2026-11-30,FOOD,174.00,UPI,Bakery items,false

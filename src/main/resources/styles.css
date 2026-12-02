@@ -1,0 +1,91 @@
+/* JavaFX CSS for the Expense Tracker */
+
+.root {
+    -fx-font-size: 13px;
+    -fx-background-color: #f1f4f9;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.10), 10, 0, 0, 2);
+}
+
+.section-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.sub-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+.hint {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 12px;
+}
+
+.summary-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e3a8a;
+}
+
+.button {
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 6 14;
+}
+
+.button.primary {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.button.primary:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.button.danger {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+}
+
+.button.danger:hover {
+    -fx-background-color: #b91c1c;
+}
+
+.stat-card {
+    -fx-padding: 12 16;
+}
+
+.stat-title {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 12px;
+}
+
+.stat-value {
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.status-bar {
+    -fx-background-color: #e2e8f0;
+    -fx-padding: 6 12;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+}
+
+.tab-pane .tab {
+    -fx-padding: 4 14;
+}
+
+.scroll-pane, .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
